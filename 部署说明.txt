@@ -1,0 +1,35 @@
+# 产教融合调查问卷网站（GitHub Pages + Supabase）
+
+## 文件
+- `index.html`：公开填写页面、管理员登录、统计看板和 CSV 导出。
+- `supabase_schema.sql`：数据库表与访问权限策略。
+
+## 一、先配置 Supabase 数据库
+1. 打开 https://supabase.com 创建项目。
+2. 打开项目的 SQL Editor，执行 `supabase_schema.sql` 全部内容。
+3. 在 Project Settings -> API 中复制 Project URL 和 anon/public key。
+4. 编辑 `index.html`，找到 `SUPABASE_URL` 与 `SUPABASE_ANON_KEY`，替换为自己的值。
+   - 只能使用 anon/public key。
+   - 绝对不要把 `service_role` / secret key 放进网页或 GitHub 仓库。
+5. 在 Supabase Authentication 中创建管理员用户（邮箱和密码）。
+6. 在 SQL Editor 执行以下语句，将管理员加入白名单（替换邮箱）：
+   insert into public.survey_admins(user_id)
+   select id from auth.users where email = '管理员邮箱';
+
+## 二、发布到 GitHub Pages
+1. 登录 https://github.com 并创建一个新仓库，例如 `industry-education-survey`。
+2. 将本部署包中的 `index.html` 和 `supabase_schema.sql` 上传到仓库根目录（与 README 同级；确保首页文件名就是 index.html）。
+3. 打开仓库 Settings -> Pages。
+4. 在 Build and deployment 下，Source 选择 `Deploy from a branch`。
+5. Branch 选择 `main`，目录选择 `/(root)`，点击 Save。
+6. 等待 GitHub Pages 部署完成，页面会显示公开网址，通常形如：
+   https://你的GitHub用户名.github.io/industry-education-survey/
+7. 使用手机流量或无痕窗口打开网址，测试问卷提交；再用管理员账号登录测试统计与 CSV 导出。
+
+## 三、重要安全与运行说明
+- 普通访客无需账号即可提交；普通访客不能读取问卷数据；只有加入 `survey_admins` 白名单的登录用户可以查看。
+- `anon/public key` 本来就用于浏览器端公开访问，安全边界由 Supabase Row Level Security 策略提供。不要发布 `service_role` 或 secret key。
+- 本模板没有收集姓名、电话等直接身份信息。正式发布前请按学校要求完善隐私告知、数据保存期限和联系人。
+- 建议启用 Supabase 验证码/反垃圾措施，并设置数据库备份与访问监控。
+- 当前看板读取最近最多 2,000 条记录；CSV 导出最多 10,000 条。大规模调查应增加分页导出。
+- GitHub Pages 只托管静态网页，不会替你创建 Supabase 项目、数据库或管理员账号。

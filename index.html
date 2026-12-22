@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>产教融合发展情况调查问卷</title>
+<style>
+:root{--blue:#2457a7;--ink:#17243a;--muted:#68758a;--line:#e3e9f2;--bg:#f4f7fb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;color:var(--ink)}
+header{background:linear-gradient(120deg,#173d78,#3674c5);color:white;padding:38px 18px}
+.hero{max-width:900px;margin:auto}.hero small{opacity:.85;letter-spacing:2px}.hero h1{font-size:clamp(25px,4vw,36px);margin:12px 0}.hero p{max-width:700px;line-height:1.8;opacity:.92;margin:0}
+main{max-width:900px;margin:26px auto;padding:0 16px 48px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:0 6px 24px #1d35570a}
+.notice{color:var(--muted);font-size:14px;line-height:1.8}.section-title{font-size:19px;margin:0 0 18px;padding-left:12px;border-left:4px solid var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.field{margin-bottom:17px}.field:last-child{margin-bottom:0}label,.label{display:block;font-weight:600;margin-bottom:8px}.req{color:#d43b3b}input,select,textarea{width:100%;border:1px solid #cfd8e5;border-radius:9px;padding:11px 12px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:96px;resize:vertical}
+.options{display:flex;flex-wrap:wrap;gap:12px 20px}.options label{font-weight:400;display:flex;align-items:center;gap:7px;margin:0}.options input{width:auto}
+button{border:0;border-radius:10px;padding:12px 20px;font:600 15px inherit;cursor:pointer}.primary{background:var(--blue);color:white}.secondary{background:#eaf0fa;color:var(--blue)}.actions{display:flex;gap:10px;flex-wrap:wrap}.hidden{display:none!important}
+#status{margin-top:14px;padding:12px;border-radius:9px;display:none;line-height:1.6}#status.ok{display:block;background:#eaf7ef;color:#176b39}#status.err{display:block;background:#fff0ef;color:#a52b22}
+.admin-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{background:#f2f6fc;padding:16px;border-radius:12px}.stat b{display:block;font-size:27px;color:var(--blue)}.stat span{font-size:13px;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f6f8fc}.table-wrap{overflow:auto}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.card{padding:18px}.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="hero"><small>INDUSTRY–EDUCATION INTEGRATION</small><h1>产教融合发展情况调查问卷</h1><p>您好！本问卷旨在了解学生、教师及企业人员对产教融合的认知、参与情况与实际需求，为深化校企合作、优化人才培养模式提供参考。问卷匿名填写，信息仅用于汇总分析。</p></div></header>
+<main>
+<section id="survey">
+<div class="card notice"><b>填写说明</b><br>预计用时 3–5 分钟。请根据实际情况作答；带 <span class="req">*</span> 为必填项。提交后问卷将统一保存，感谢您的支持！</div>
+<form id="surveyForm">
+<div class="card"><h2 class="section-title">一、基本信息</h2>
+<div class="grid">
+<div class="field"><label>您的身份 <span class="req">*</span></label><select name="identity" required><option value="">请选择</option><option>学生</option><option>教师</option><option>企业管理人员</option><option>企业员工/技术人员</option><option>其他</option></select></div>
+<div class="field"><label>所在单位/学校/企业（可选）</label><input name="organization" maxlength="120" placeholder="可不填写"></div>
+<div class="field"><label>所在专业/部门/岗位（可选）</label><input name="major" maxlength="120"></div>
+<div class="field"><label>所在年级/工作年限（可选）</label><input name="experience" maxlength="60" placeholder="如：大三 / 3年"></div>
+</div></div>
+<div class="card"><h2 class="section-title">二、产教融合认知与参与</h2>
+<div class="field"><label>1. 您对“产教融合”的了解程度？ <span class="req">*</span></label><div class="options"><label><input type="radio" name="awareness" value="非常了解" required>非常了解</label><label><input type="radio" name="awareness" value="比较了解">比较了解</label><label><input type="radio" name="awareness" value="一般">一般</label><label><input type="radio" name="awareness" value="不太了解">不太了解</label><label><input type="radio" name="awareness" value="完全不了解">完全不了解</label></div></div>
+<div class="field"><label>2. 您是否参与过校企合作、实习实训或企业项目？ <span class="req">*</span></label><div class="options"><label><input type="radio" name="participation" value="经常参与" required>经常参与</label><label><input type="radio" name="participation" value="偶尔参与">偶尔参与</label><label><input type="radio" name="participation" value="听说过但未参与">听说过但未参与</label><label><input type="radio" name="participation" value="从未参与">从未参与</label></div></div>
+<div class="field"><label>3. 您认为产教融合最重要的合作内容有哪些？（可多选） <span class="req">*</span></label><div class="options">
+<label><input type="checkbox" name="cooperation" value="共建实习实训基地">共建实习实训基地</label><label><input type="checkbox" name="cooperation" value="共同制定人才培养方案">共同制定人才培养方案</label><label><input type="checkbox" name="cooperation" value="企业导师进课堂">企业导师进课堂</label><label><input type="checkbox" name="cooperation" value="共同开发课程教材">共同开发课程教材</label><label><input type="checkbox" name="cooperation" value="技术研发与成果转化">技术研发与成果转化</label><label><input type="checkbox" name="cooperation" value="学生就业与岗位对接">学生就业与岗位对接</label></div></div>
+</div>
+<div class="card"><h2 class="section-title">三、实施效果与现实问题</h2>
+<div class="field"><label>4. 您认为当前产教融合的总体效果如何？ <span class="req">*</span></label><div class="options"><label><input type="radio" name="effect" value="非常好" required>非常好</label><label><input type="radio" name="effect" value="比较好">比较好</label><label><input type="radio" name="effect" value="一般">一般</label><label><input type="radio" name="effect" value="不太好">不太好</label><label><input type="radio" name="effect" value="不了解">不了解</label></div></div>
+<div class="field"><label>5. 您认为目前主要存在哪些问题？（可多选）</label><div class="options">
+<label><input type="checkbox" name="problems" value="合作机制不完善">合作机制不完善</label><label><input type="checkbox" name="problems" value="企业参与积极性不足">企业参与积极性不足</label><label><input type="checkbox" name="problems" value="课程与岗位需求脱节">课程与岗位需求脱节</label><label><input type="checkbox" name="problems" value="实习实训资源不足">实习实训资源不足</label><label><input type="checkbox" name="problems" value="评价与激励机制不健全">评价与激励机制不健全</label><label><input type="checkbox" name="problems" value="信息沟通不畅">信息沟通不畅</label><label><input type="checkbox" name="problems" value="暂未发现明显问题">暂未发现明显问题</label></div></div>
+<div class="field"><label>6. 您最希望加强哪些方面？（可多选）</label><div class="options">
+<label><input type="checkbox" name="needs" value="增加真实企业项目">增加真实企业项目</label><label><input type="checkbox" name="needs" value="增加实践教学课时">增加实践教学课时</label><label><input type="checkbox" name="needs" value="加强双师型教师队伍">加强双师型教师队伍</label><label><input type="checkbox" name="needs" value="拓展实习就业渠道">拓展实习就业渠道</label><label><input type="checkbox" name="needs" value="完善校企协同机制">完善校企协同机制</label><label><input type="checkbox" name="needs" value="加强技术创新合作">加强技术创新合作</label></div></div>
+<div class="field"><label>7. 您对产教融合工作的意见或建议（选填）</label><textarea name="suggestion" maxlength="2000" placeholder="欢迎提出具体建议……"></textarea></div>
+</div>
+<div class="card"><label class="options"><input type="checkbox" id="consent" required>我已了解问卷用途，并同意提交上述问卷答案。 <span class="req">*</span></label><p class="notice">请勿填写身份证号、手机号等不必要的个人敏感信息。</p><button class="primary" type="submit">提交问卷</button><div id="status" role="status"></div></div>
+</form></section>
+<section class="card" id="adminLogin"><h2 class="section-title">管理员入口</h2><p class="notice">管理员使用 Supabase Auth 账号登录后查看统计结果。普通填写者无需登录。</p><div class="grid"><div class="field"><label>管理员邮箱</label><input id="email" type="email" autocomplete="username"></div><div class="field"><label>密码</label><input id="password" type="password" autocomplete="current-password"></div></div><div class="actions"><button class="primary" id="loginBtn">管理员登录</button><button class="secondary" id="logoutBtn" class="hidden">退出登录</button></div><div id="adminStatus" class="notice"></div></section>
+<section class="card hidden" id="dashboard"><div class="admin-top"><h2 class="section-title">问卷统计管理</h2><div class="actions"><button class="secondary" id="refreshBtn">刷新数据</button><button class="secondary" id="csvBtn">导出 CSV</button></div></div><div class="stats"><div class="stat"><b id="total">0</b><span>回收问卷</span></div><div class="stat"><b id="students">0</b><span>学生填写</span></div><div class="stat"><b id="staff">0</b><span>教师及企业人员</span></div></div><div id="breakdowns"></div><h3>最新提交记录</h3><div class="table-wrap"><table><thead><tr><th>提交时间</th><th>身份</th><th>单位</th><th>认知程度</th><th>总体效果</th></tr></thead><tbody id="records"></tbody></table></div></section>
+</main><footer>产教融合发展情况调查 · 感谢您的参与</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+/* 部署前填写 Supabase 项目 URL 和 anon key；anon key 可公开，service_role key 绝不可放入网页。 */
+const SUPABASE_URL = "在此填写_SUPABASE项目URL";
+const SUPABASE_ANON_KEY = "在此填写_SUPABASE_ANON_KEY";
+const configured = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("填写") && !SUPABASE_ANON_KEY.includes("填写");
+const db = configured ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+const form=document.getElementById('surveyForm'), statusBox=document.getElementById('status');
+function values(name){return [...form.querySelectorAll(`[name="${name}"]:checked`)].map(x=>x.value)}
+function message(el,msg,kind=''){el.textContent=msg;el.className=kind}
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ if(!form.reportValidity())return;
+ if(!db){message(statusBox,'网站尚未连接在线数据库。请管理员先完成部署配置；当前不会假装提交成功。','err');return}
+ const fd=new FormData(form);
+ const payload={identity:fd.get('identity'),organization:fd.get('organization')||null,major:fd.get('major')||null,experience:fd.get('experience')||null,awareness:fd.get('awareness'),participation:fd.get('participation'),cooperation:values('cooperation'),effect:fd.get('effect'),problems:values('problems'),needs:values('needs'),suggestion:fd.get('suggestion')||null};
+ if(!payload.cooperation.length){message(statusBox,'请至少选择一项合作内容。','err');return}
+ const {error}=await db.from('survey_responses').insert(payload);
+ if(error){message(statusBox,'提交失败：'+error.message+'。请稍后重试或联系管理员。','err');return}
+ form.reset();message(statusBox,'提交成功！感谢您参与本次调查。','ok');
+});
+const adminStatus=document.getElementById('adminStatus'),dashboard=document.getElementById('dashboard');
+document.getElementById('loginBtn').onclick=async()=>{
+ if(!db){message(adminStatus,'请先配置 Supabase URL 和 anon key。');return}
+ const {data,error}=await db.auth.signInWithPassword({email:document.getElementById('email').value,password:document.getElementById('password').value});
+ if(error){message(adminStatus,'登录失败：'+error.message);return}
+ message(adminStatus,'登录成功。正在加载统计……');await loadDashboard();
+};
+document.getElementById('logoutBtn').onclick=async()=>{if(db)await db.auth.signOut();dashboard.classList.add('hidden');message(adminStatus,'已退出登录。')};
+async function loadDashboard(){
+ const {data:{session}}=await db.auth.getSession();if(!session){dashboard.classList.add('hidden');return}
+ const {data,error}=await db.from('survey_responses').select('*').order('created_at',{ascending:false}).limit(2000);
+ if(error){message(adminStatus,'读取失败：'+error.message+'。请检查管理员权限策略。');return}
+ const rows=data||[];dashboard.classList.remove('hidden');
+ document.getElementById('total').textContent=rows.length;
+ document.getElementById('students').textContent=rows.filter(x=>x.identity==='学生').length;
+ document.getElementById('staff').textContent=rows.filter(x=>x.identity!=='学生').length;
+ const defs=[['身份分布','identity'],['了解程度','awareness'],['参与情况','participation'],['总体效果','effect']];
+ document.getElementById('breakdowns').innerHTML=defs.map(([title,key])=>{
+ const counts={};rows.forEach(r=>{counts[r[key]||'未填写']=(counts[r[key]||'未填写']||0)+1});
+ return `<div style="margin:22px 0"><h3>${title}</h3><div class="table-wrap"><table><tbody>${Object.entries(counts).map(([k,v])=>`<tr><td>${escapeHtml(k)}</td><td>${v}</td><td>${rows.length?Math.round(v/rows.length*100):0}%</td></tr>`).join('')}</tbody></table></div></div>`;
+ }).join('');
+ document.getElementById('records').innerHTML=rows.slice(0,100).map(r=>`<tr><td>${new Date(r.created_at).toLocaleString('zh-CN')}</td><td>${escapeHtml(r.identity)}</td><td>${escapeHtml(r.organization||'—')}</td><td>${escapeHtml(r.awareness)}</td><td>${escapeHtml(r.effect)}</td></tr>`).join('');
+ document.getElementById('logoutBtn').classList.remove('hidden');
+}
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+document.getElementById('refreshBtn').onclick=loadDashboard;
+document.getElementById('csvBtn').onclick=async()=>{
+ const {data,error}=await db.from('survey_responses').select('*').order('created_at',{ascending:false}).limit(10000);
+ if(error){message(adminStatus,'导出失败：'+error.message);return}
+ const cols=['created_at','identity','organization','major','experience','awareness','participation','cooperation','effect','problems','needs','suggestion'];
+ const csv=[cols.join(','),...(data||[]).map(r=>cols.map(k=>'"'+String(Array.isArray(r[k])?r[k].join('、'):r[k]??'').replace(/"/g,'""')+'"').join(','))].join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='产教融合问卷数据.csv';a.click();URL.revokeObjectURL(a.href);
+};
+if(db)db.auth.onAuthStateChange((_event,session)=>{if(!session)dashboard.classList.add('hidden')});
+</script></body></html>
